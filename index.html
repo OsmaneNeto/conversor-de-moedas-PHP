@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Conversor de Moedas</title>
+</head>
+<body>
+    <h2>Conversor de Moedas</h2>
+    <form action="conversor.php" method="POST">
+        <label for="valor">Valor em Reais (R$):</label>
+        <input type="number" name="valor" step="0.01" required><br><br>
+
+        <label for="moeda">Converter para:</label>
+        <select name="moeda" required>
+            <option value="dolar">Dólar</option>
+            <option value="euro">Euro</option>
+            <option value="libra">Libra</option>
+        </select><br><br>
+
+        <input type="submit" value="Converter">
+    </form>
+</body>
+</html>
